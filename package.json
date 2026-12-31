@@ -1,6 +1,7 @@
 {
   "name": "@xenonbrowser/nucleus",
   "private": true,
+  "license": "AGPL-3.0-only",
   "packageManager": "pnpm@12.16.1",
   "scripts": {
     "check": "git diff-tree --root --first-parent -m -r --check HEAD"
