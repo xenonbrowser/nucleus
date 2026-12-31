@@ -8,3 +8,11 @@ The browser will verify downloads and apply rules and shortcuts on the device. T
 for page addresses, search terms or a Xenon account.
 
 See [the testing guide](docs/testing.md) for local checks.
+
+## License
+
+The software in this repository is licensed under the
+[GNU Affero General Public License, version 3 only](LICENSE) (`AGPL-3.0-only`).
+
+Under section 7(e), we grant no trademark rights in Xenon names or logos through this license.
+Independent brand artwork and third-party materials retain their own terms.
