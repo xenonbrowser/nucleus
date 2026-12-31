@@ -3,7 +3,7 @@
 Before editing anything, open and apply the [agent instructions and working agreement](https://github.com/MaudeCode/.github/blob/main/REPOSITORIES.md#agent-instructions).
 This file adds only what is local to this repository.
 
-Kanvil project `XSVC` uses the following scopes.
+Kanvil project `XNUC` uses the following scopes.
 
 - `publisher` covers update formats, source processing, signing and delivery.
 - `tooling` covers CI, workflows, scripts and repository documentation.
